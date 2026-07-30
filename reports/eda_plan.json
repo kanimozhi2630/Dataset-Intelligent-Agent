@@ -1,0 +1,217 @@
+{
+  "dataset_type": "tabular",
+  "problem_type": "regression",
+  "target_column": "price",
+  "feature_summary": {
+    "numeric": [
+      "price",
+      "area",
+      "bedrooms",
+      "bathrooms",
+      "stories",
+      "parking"
+    ],
+    "categorical": [
+      "mainroad",
+      "guestroom",
+      "basement",
+      "hotwaterheating",
+      "airconditioning",
+      "prefarea",
+      "furnishingstatus"
+    ],
+    "boolean": [],
+    "datetime": []
+  },
+  "dataset_shape": {
+    "rows": 545,
+    "columns": 13
+  },
+  "recommended_visualizations": [
+    {
+      "type": "Target Distribution",
+      "description": "Distribution of price to understand class balance",
+      "chart_type": "Histogram"
+    },
+    {
+      "type": "Correlation Heatmap",
+      "description": "Correlation matrix to identify relationships between numeric features",
+      "chart_type": "Heatmap"
+    },
+    {
+      "type": "Categorical Feature Counts",
+      "description": "Count plots for categorical features to understand value distribution",
+      "chart_type": "Count Plot"
+    },
+    {
+      "type": "Target vs Numeric Features",
+      "description": "Box plots or violin plots showing price distribution across numeric features",
+      "chart_type": "Scatter Plot"
+    },
+    {
+      "type": "Missing Value Analysis",
+      "description": "Heatmap showing missing value patterns across features",
+      "chart_type": "Missing Value Heatmap"
+    },
+    {
+      "type": "Outlier Detection",
+      "description": "Box plots to identify outliers in numeric features",
+      "chart_type": "Box Plot"
+    },
+    {
+      "type": "Violin Plot",
+      "description": "Violin plots to visualize distribution and outliers of numeric features",
+      "chart_type": "Violin Plot"
+    }
+  ],
+  "recommended_preprocessing": [
+    {
+      "technique": "Label Encoding",
+      "description": "Encode mainroad using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode guestroom using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode basement using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode hotwaterheating using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode airconditioning using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode prefarea using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Label Encoding",
+      "description": "Encode furnishingstatus using label encoding for ordinal categories",
+      "columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea",
+        "furnishingstatus"
+      ]
+    },
+    {
+      "technique": "Standard Scaling",
+      "description": "Standardize numeric features using StandardScaler for algorithms sensitive to scale",
+      "columns": [
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "parking"
+      ]
+    },
+    {
+      "technique": "Missing Value Imputation",
+      "description": "Handle missing values using mean/median for numeric and mode for categorical",
+      "columns": "All columns with missing values"
+    },
+    {
+      "technique": "Outlier Detection",
+      "description": "Identify and handle outliers using IQR or Z-score methods",
+      "columns": [
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "parking"
+      ]
+    }
+  ],
+  "recommended_statistical_analyses": [
+    {
+      "analysis": "Correlation Matrix",
+      "description": "Compute correlation matrix to identify relationships between features and target"
+    },
+    {
+      "analysis": "Distribution Analysis",
+      "description": "Analyze distributions of numeric features to check normality"
+    },
+    {
+      "analysis": "Outlier Analysis",
+      "description": "Identify outliers using IQR or Z-score methods"
+    },
+    {
+      "analysis": "Scatter Plot Analysis",
+      "description": "Generate scatter plots of price vs other numeric features"
+    },
+    {
+      "analysis": "Residual Analysis",
+      "description": "Prepare for residual analysis to check model assumptions"
+    },
+    {
+      "analysis": "Regression Plot Preparation",
+      "description": "Prepare regression plots to visualize relationships"
+    }
+  ],
+  "user_query": "find the best dataset for house prediction",
+  "cleaned_dataset_path": "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\datasets\\cleaned\\Housing_cleaned.csv"
+}

@@ -1,0 +1,227 @@
+{
+  "rows_before": 545,
+  "rows_after": 545,
+  "columns_before": 13,
+  "columns_after": 15,
+  "missing_values_handled": 0,
+  "imputation_details": {
+    "numeric_mean": [],
+    "numeric_median": [],
+    "categorical_mode": []
+  },
+  "encoding_method": {
+    "one_hot_encoded": [
+      "furnishingstatus"
+    ],
+    "frequency_encoded": [],
+    "skipped": [],
+    "identifier_skipped": [],
+    "boolean_skipped": [
+      "mainroad",
+      "guestroom",
+      "basement",
+      "hotwaterheating",
+      "airconditioning",
+      "prefarea",
+      "mainroad",
+      "guestroom",
+      "basement",
+      "hotwaterheating",
+      "airconditioning",
+      "prefarea"
+    ]
+  },
+  "scaled_columns": [
+    "area",
+    "bedrooms",
+    "bathrooms",
+    "stories",
+    "parking"
+  ],
+  "scaling_method": "standard",
+  "constant_columns_removed": [],
+  "high_correlation_pairs": [],
+  "outlier_summary": {
+    "price": {
+      "Q1": 3430000.0,
+      "Q3": 5740000.0,
+      "IQR": 2310000.0,
+      "lower_bound": -35000.0,
+      "upper_bound": 9205000.0,
+      "outlier_count": 15,
+      "outlier_percentage": 2.7522935779816518
+    },
+    "area": {
+      "Q1": -0.7151451190654733,
+      "Q3": 0.5578300338533473,
+      "IQR": 1.2729751529188205,
+      "lower_bound": -2.624607848443704,
+      "upper_bound": 2.467292763231578,
+      "outlier_count": 15,
+      "outlier_percentage": 2.7522935779816518
+    },
+    "bedrooms": {
+      "Q1": -1.308862733990682,
+      "Q3": 0.047278311684073836,
+      "IQR": 1.3561410456747558,
+      "lower_bound": -3.343074302502816,
+      "upper_bound": 2.081489880196208,
+      "outlier_count": 12,
+      "outlier_percentage": 2.2018348623853212
+    },
+    "bathrooms": {
+      "Q1": -0.5701867118926005,
+      "Q3": 1.4218117367065486,
+      "IQR": 1.991998448599149,
+      "lower_bound": -3.558184384791324,
+      "upper_bound": 4.409809409605272,
+      "outlier_count": 1,
+      "outlier_percentage": 0.1834862385321101
+    },
+    "stories": {
+      "Q1": -0.9293966635677897,
+      "Q3": 0.22441012833299692,
+      "IQR": 1.1538067919007866,
+      "lower_bound": -2.66010685141897,
+      "upper_bound": 1.9551203161841768,
+      "outlier_count": 41,
+      "outlier_percentage": 7.522935779816514
+    },
+    "parking": {
+      "Q1": -0.8057412374245417,
+      "Q3": 0.35597562605793237,
+      "IQR": 1.1617168634824742,
+      "lower_bound": -2.548316532648253,
+      "upper_bound": 2.0985509212816438,
+      "outlier_count": 12,
+      "outlier_percentage": 2.2018348623853212
+    }
+  },
+  "target_column": "price",
+  "processed_dataset_path": "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\datasets\\processed\\Housing_processed.csv",
+  "dataset_profile": {
+    "dataset_type": "tabular",
+    "problem_type": "regression",
+    "target_column": "price",
+    "row_count": 545,
+    "column_count": 13,
+    "identifier_columns": [],
+    "boolean_columns": [
+      "mainroad",
+      "guestroom",
+      "basement",
+      "hotwaterheating",
+      "airconditioning",
+      "prefarea"
+    ]
+  },
+  "preprocessing_decisions": [
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "mainroad"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "guestroom"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "basement"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "hotwaterheating"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "airconditioning"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Boolean Detection",
+      "columns": [
+        "prefarea"
+      ],
+      "decision": "Preserve without scaling/encoding",
+      "reason": "Column contains Yes/No or Y/N values",
+      "confidence": 1.0
+    },
+    {
+      "step": "Categorical Encoding",
+      "columns": [
+        "furnishingstatus"
+      ],
+      "decision": "One-Hot Encoding",
+      "reason": "Low cardinality (3 unique values <=10)",
+      "confidence": 0.95
+    },
+    {
+      "step": "Feature Scaling",
+      "columns": [
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "parking"
+      ],
+      "decision": "standard",
+      "reason": "Continuous numeric features (excluding identifiers, booleans, and encoded columns)",
+      "confidence": 0.95
+    }
+  ],
+  "scaler_details": {
+    "selected_scaler": "standard",
+    "reason": "StandardScaler for normalization",
+    "skipped_columns": [
+      "price"
+    ],
+    "skip_reasons": {
+      "identifier_columns": [],
+      "boolean_columns": [
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "prefarea"
+      ],
+      "target_column": "price",
+      "already_encoded": []
+    }
+  },
+  "outlier_overview": {
+    "columns_with_outliers": 6,
+    "total_outliers_detected": 42,
+    "highest_outlier_column": "price",
+    "highest_outlier_count": 7
+  },
+  "execution_metadata": {
+    "execution_time": "2026-07-30T09:49:24.688298",
+    "generated_at": "2026-07-30T09:49:24.688305",
+    "preprocessing_agent_version": "2.0.0"
+  }
+}

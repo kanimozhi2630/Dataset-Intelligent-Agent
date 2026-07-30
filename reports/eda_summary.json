@@ -1,0 +1,56 @@
+{
+  "dataset_shape": {
+    "rows": 545,
+    "columns": 13
+  },
+  "target_column": "price",
+  "problem_type": "regression",
+  "numeric_columns": [
+    "price",
+    "area",
+    "bedrooms",
+    "bathrooms",
+    "stories",
+    "parking"
+  ],
+  "categorical_columns": [
+    "mainroad",
+    "guestroom",
+    "basement",
+    "hotwaterheating",
+    "airconditioning",
+    "prefarea",
+    "furnishingstatus"
+  ],
+  "boolean_columns": [],
+  "datetime_columns": [],
+  "missing_values": {
+    "price": 0,
+    "area": 0,
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "stories": 0,
+    "mainroad": 0,
+    "guestroom": 0,
+    "basement": 0,
+    "hotwaterheating": 0,
+    "airconditioning": 0,
+    "parking": 0,
+    "prefarea": 0,
+    "furnishingstatus": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_rows": 0,
+  "memory_usage_mb": 0.21671676635742188,
+  "charts_generated": 7,
+  "chart_paths": [
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\histogram_price_area_bedrooms.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\correlation_heatmap.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\countplot_mainroad_guestroom_basement.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\scatter_price_area.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\missing_value_heatmap.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\boxplot_price_area_bedrooms.png",
+    "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots\\violin_price_area_bedrooms.png"
+  ],
+  "plots_directory": "C:\\Users\\Kanimozhi\\Desktop\\dataset-intelligence-agent\\reports\\plots"
+}
